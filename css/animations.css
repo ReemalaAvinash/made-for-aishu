@@ -1,0 +1,723 @@
+/* ==========================================
+   HEART BEAT
+========================================== */
+
+@keyframes heartbeat{
+
+0%{
+
+transform:scale(1);
+
+}
+
+25%{
+
+transform:scale(1.15);
+
+}
+
+50%{
+
+transform:scale(.95);
+
+}
+
+75%{
+
+transform:scale(1.12);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+
+/* ==========================================
+   LOADER BAR
+========================================== */
+
+@keyframes loading{
+
+0%{
+
+width:0%;
+
+}
+
+100%{
+
+width:100%;
+
+}
+
+}
+
+.loading-progress{
+
+animation:loading 3s linear forwards;
+
+}
+
+
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.25;
+
+}
+
+50%{
+
+opacity:.5;
+
+}
+
+80%{
+
+opacity:.2;
+
+}
+
+100%{
+
+transform:translateY(-120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+
+
+/* ==========================================
+   HERO FADE
+========================================== */
+
+@keyframes heroFade{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.hero-content{
+
+animation:heroFade 1.8s ease;
+
+}
+
+
+
+/* ==========================================
+   BUTTON GLOW
+========================================== */
+
+@keyframes pulseGlow{
+
+0%{
+
+box-shadow:
+
+0 0 15px rgba(255,79,163,.25);
+
+}
+
+50%{
+
+box-shadow:
+
+0 0 35px rgba(255,79,163,.6);
+
+}
+
+100%{
+
+box-shadow:
+
+0 0 15px rgba(255,79,163,.25);
+
+}
+
+}
+
+.hero-buttons button{
+
+animation:pulseGlow 3s infinite;
+
+}
+
+
+
+/* ==========================================
+   SCROLL
+========================================== */
+
+@keyframes scrollMove{
+
+0%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+50%{
+
+transform:translateY(10px);
+
+opacity:.5;
+
+}
+
+100%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+.scroll-indicator{
+
+animation:scrollMove 2s infinite;
+
+}
+/* ==========================================
+   STAR TWINKLE
+========================================== */
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.15;
+
+}
+
+50%{
+
+opacity:.45;
+
+}
+
+}
+
+#stars{
+
+animation:twinkle 4s ease-in-out infinite;
+
+}
+
+
+
+/* ==========================================
+   GALAXY GLOW
+========================================== */
+
+@keyframes glowMove1{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+50%{
+
+transform:translate(60px,40px);
+
+}
+
+100%{
+
+transform:translate(0,0);
+
+}
+
+}
+
+@keyframes glowMove2{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+50%{
+
+transform:translate(-50px,-40px);
+
+}
+
+100%{
+
+transform:translate(0,0);
+
+}
+
+}
+
+
+
+/* ==========================================
+   FLOATING PARTICLES
+========================================== */
+
+@keyframes particlesFloat{
+
+0%{
+
+background-position:0 0,0 0,0 0;
+
+}
+
+100%{
+
+background-position:
+300px -300px,
+-250px -250px,
+200px -200px;
+
+}
+
+}
+
+#particles{
+
+animation:particlesFloat 30s linear infinite;
+
+}
+
+
+
+/* ==========================================
+   GALLERY FADE
+========================================== */
+
+@keyframes galleryFade{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.photo-card{
+
+animation:galleryFade 1s ease both;
+
+}
+
+
+
+/* ==========================================
+   LETTER APPEAR
+========================================== */
+
+@keyframes letterFade{
+
+from{
+
+opacity:0;
+
+transform:translateY(70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.letter-card{
+
+animation:letterFade 1.2s ease both;
+
+}
+
+
+
+/* ==========================================
+   SURPRISE BUTTON
+========================================== */
+
+@keyframes glowButton{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+#surpriseBtn{
+
+animation:glowButton 2.5s infinite;
+
+}
+
+
+
+/* ==========================================
+   IMAGE SHINE
+========================================== */
+
+.photo-card{
+
+position:relative;
+
+}
+
+.photo-card::before{
+
+content:"";
+
+position:absolute;
+
+top:-100%;
+
+left:-50%;
+
+width:40%;
+
+height:300%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.35),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+transition:.8s;
+
+}
+
+.photo-card:hover::before{
+
+left:150%;
+
+}
+/* ==========================================
+   BALLOON FLOAT
+========================================== */
+
+@keyframes balloonFloat{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-130vh);
+
+opacity:0;
+
+}
+
+}
+
+
+
+/* ==========================================
+   HERO TITLE GLOW
+========================================== */
+
+@keyframes heroGlow{
+
+0%{
+
+text-shadow:
+0 0 10px rgba(255,79,163,.35);
+
+}
+
+50%{
+
+text-shadow:
+0 0 30px rgba(255,79,163,.9),
+0 0 60px rgba(255,79,163,.4);
+
+}
+
+100%{
+
+text-shadow:
+0 0 10px rgba(255,79,163,.35);
+
+}
+
+}
+
+.hero h1{
+
+animation:heroGlow 4s infinite;
+
+}
+
+.hero h2{
+
+animation:heroGlow 5s infinite;
+
+}
+
+
+
+/* ==========================================
+   FADE IN UP
+========================================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.section{
+
+animation:fadeUp 1s ease;
+
+}
+
+
+
+/* ==========================================
+   SURPRISE CARD
+========================================== */
+
+@keyframes cardFloat{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+.surprise-card{
+
+animation:cardFloat 5s ease-in-out infinite;
+
+}
+
+
+
+/* ==========================================
+   FOOTER GLOW
+========================================== */
+
+@keyframes footerGlow{
+
+0%{
+
+opacity:.8;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:.8;
+
+}
+
+}
+
+footer h2{
+
+animation:footerGlow 3s infinite;
+
+}
+
+
+
+/* ==========================================
+   LOADER FADE
+========================================== */
+
+@keyframes loaderFade{
+
+to{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+}
+
+.loader-hide{
+
+animation:loaderFade .8s forwards;
+
+}
+
+
+
+/* ==========================================
+   IMAGE POP
+========================================== */
+
+.photo-card:hover{
+
+animation:imagePop .4s ease;
+
+}
+
+@keyframes imagePop{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.03);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+
+/* ==========================================
+   BUTTON CLICK
+========================================== */
+
+.hero-buttons button:active,
+#surpriseBtn:active{
+
+transform:scale(.96);
+
+}

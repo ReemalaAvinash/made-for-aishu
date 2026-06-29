@@ -1,0 +1,76 @@
+/* ==========================================
+   COLORS
+========================================== */
+
+:root{
+
+--bg:#09090f;
+--bg2:#11111b;
+--surface:rgba(255,255,255,.08);
+
+--pink:#ff4fa3;
+--pink-light:#ff8fc7;
+
+--purple:#8b5cf6;
+
+--white:#ffffff;
+
+--text:#ececec;
+
+--muted:#bcbcbc;
+
+--glass:rgba(255,255,255,.08);
+
+--border:rgba(255,255,255,.15);
+
+--shadow:0 15px 40px rgba(0,0,0,.35);
+
+--radius:22px;
+
+--transition:.45s ease;
+
+--max-width:1300px;
+
+}
+
+
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+:root{
+
+--title-font:"Great Vibes",cursive;
+
+--body-font:"Poppins",sans-serif;
+
+--hero-size:clamp(3rem,7vw,6.5rem);
+
+--name-size:clamp(2.2rem,5vw,4rem);
+
+--section-title:clamp(2rem,4vw,3rem);
+
+--text-size:1rem;
+
+}
+
+
+
+/* ==========================================
+   SPACING
+========================================== */
+
+:root{
+
+--space-xs:10px;
+
+--space-sm:20px;
+
+--space-md:40px;
+
+--space-lg:80px;
+
+--space-xl:120px;
+
+}
